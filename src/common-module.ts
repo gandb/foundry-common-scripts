@@ -12,6 +12,7 @@ import {
 import { DummySocket } from "./sockets/implementations/common-socket-dummy";
 import { SocketLib } from "./sockets/implementations/common-socket-socketlib";
 import { NPCDialog } from "./submodules";
+import { NpcGenerator } from "./submodules/npc-generator/npc-generator";
 import { FlightMovement } from "./submodules/flight-movement/flight-movement";
 import { socketTest } from "./sockets/common-socket-test";
 import { Socket } from "./sockets";
@@ -80,6 +81,7 @@ export class CommonModule extends ModuleBase {
       new DialogUtils(),
       new HideUnidentify(),
       new FlightMovement(),
+      new NpcGenerator(),
     );
 
     for (const subModule of subModules) {

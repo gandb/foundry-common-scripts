@@ -1,5 +1,15 @@
 # Changelog - common-scripts-dnd5ed
 
+## [2.0.204] - 2026-12-12
+
+### New
+- R12 — Special NPC configurator ("NPC Especial"): GM-only menu entry in the module
+  settings that opens an 8-screen window to create NPCs as data (`lines`, `groupToLines`,
+  `grupos`), import/export them as JSON and prove export fidelity (Minsc → Minsc 2, diff zero).
+  NPCs are stored in the world setting `npcSpecialDatabase`.
+- `tools/seed-minsc.mjs` builds `npcs/minsc.json` from the `forgotten-realms` runtime sources,
+  so the seed is never typed by hand.
+
 ## [2.0.1] - 2026-05-28
 
 ### Fixed
