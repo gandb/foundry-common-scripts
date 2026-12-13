@@ -8,6 +8,7 @@ export {
   NPCDialog,
   NPCPortraitDialog,
   FlightMovement,
+  initSpecialItems,
 } from "./submodules";
 export { SocketLib, ChatSocket, DummySocket } from "./sockets";
 export type { Socket } from "./sockets";

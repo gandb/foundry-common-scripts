@@ -9,6 +9,7 @@ import {
   ModuleBase,
   SubModuleBase,
   FlightMovement,
+  initSpecialItems,
 } from "./";
 
 const commonModule = new CommonModule();
@@ -72,6 +73,7 @@ async function initModule() {
   });
 
   commonModule.init();
+  initSpecialItems();
 }
 
 win.TaulukkoCommon.moduleProccessId = proccessModuleId;
